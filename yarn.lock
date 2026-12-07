@@ -2556,6 +2556,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@noble/hashes@npm:^1.2.0":
+  version: 1.8.2
+  resolution: "@noble/hashes@npm:1.8.2"
+  checksum: 5f24446c6048232303996ddb71a12177b290679054669e4d8c3c0d93a95b5dd43ccc0f8fa1ee3a857e46157ac8c490bbf277029b90e971b04c87cfb4ef365960
+  languageName: node
+  linkType: hard
+
 "@nodelib/fs.scandir@npm:2.1.5":
   version: 2.1.5
   resolution: "@nodelib/fs.scandir@npm:2.1.5"
@@ -2956,7 +2963,7 @@ __metadata:
     "@types/node": ^14.14.37
     "@types/prettier": ^2.1.5
     "@types/rimraf": ^3.0.0
-    bip39: 3.0.4
+    bip39: 3.1.2
     codecov: ^3.8.1
     eslint: 7.32.0
     eslint-plugin-prettier: ^4.0.0
@@ -4520,7 +4527,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bip39@npm:3.0.4, bip39@npm:^3.0.2":
+"bip39@npm:3.1.2":
+  version: 3.1.2
+  resolution: "bip39@npm:3.1.2"
+  dependencies:
+    "@noble/hashes": ^1.2.0
+  checksum: bb9df98ee9de896aad588c40a8e841f992c0c466d71853f2c118469ad3b996946aaef93a85c10036addc5f09b35db2f3868cb001c38d9a10ad94ba1e350b7172
+  languageName: node
+  linkType: hard
+
+"bip39@npm:^3.0.2":
   version: 3.0.4
   resolution: "bip39@npm:3.0.4"
   dependencies:
